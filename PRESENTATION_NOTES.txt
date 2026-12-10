@@ -1,0 +1,22 @@
+PRESENTATION SPEAKING NOTES
+
+1. Introduction
+"Our project is Suspicious File Detection Using Machine Learning. In digital forensics, investigators may recover many files. Checking every file manually takes time, so we propose a tool that helps prioritise files."
+
+2. Problem and objective
+"File names and extensions alone cannot tell us whether a file is dangerous. Our aim is to extract multiple file characteristics and use a machine-learning model to classify each file as suspicious or non-suspicious."
+
+3. Workflow
+"We select a forensic copy of a file. The program extracts static features such as extension, size, entropy, printable ratio and header mismatch. These values are passed to a trained Random Forest model. The application displays a class and score for investigator review."
+
+4. Implementation
+"We used Python, Pandas, scikit-learn and Streamlit. The feature extraction module reads file bytes but does not run the file. The Streamlit page makes the prototype easy to demonstrate."
+
+5. Results — be transparent
+"Our current training dataset is synthetic and contains 800 generated examples. The displayed metrics are from a held-out part of that synthetic dataset. They show that the pipeline works, but they are not evidence of real-world malware-detection accuracy. A larger, verified dataset is needed for a research-grade system."
+
+6. Live demo
+"I will select an authorised sample file. The tool displays its extracted features, SHA-256 hash, predicted class and suspicion score. We treat this as an initial warning only."
+
+7. Conclusion
+"The project demonstrates how machine learning can support forensic file triage. The investigator must preserve the original evidence and perform further validation using accepted forensic procedures."
